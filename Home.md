@@ -12,13 +12,13 @@ See the [design document](Design) and the StrangeLoop conference [slides](http:/
   * Can bound by the size of the values (e.g. Multimap cache).
   * Can notify a listener when an entry is evicted.
 
-See the [tutorial](../ExampleUsage) for examples of using this library.
+See the [tutorial](ExampleUsage) for examples of using this library.
 
 # Status #
   * **Released v1.4.2** with _Least-Recently-Used_ page replacement policy.
   * Integrated into [Google Guava](http://code.google.com/p/guava-libraries/) ([MapMaker](http://guava-libraries.googlecode.com/svn/trunk/javadoc/com/google/common/collect/MapMaker.html), [CacheBuilder](http://guava-libraries.googlecode.com/svn/trunk/javadoc/com/google/common/cache/CacheBuilder.html))
 
-See the [Changelog](../Changelog) for version history.
+See the [Changelog](Changelog) for version history.
 
 ## Future ##
 
@@ -26,7 +26,7 @@ See the [Changelog](../Changelog) for version history.
 
   * [Caffeine](https://github.com/ben-manes/caffeine): A Java 8 rewrite of Guava Cache is the current focus for further development.
 
-See the [Changelog](../Changelog) for more details and current progress.
+See the [Changelog](Changelog) for more details and current progress.
 
 ## Maven ##
 Maven users should choose one of the dependencies based on their JDK version.
