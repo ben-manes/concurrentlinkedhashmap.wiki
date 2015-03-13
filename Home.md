@@ -4,7 +4,7 @@ A high performance version of [java.util.LinkedHashMap](http://java.sun.com/java
   * A linked list runs through a [ConcurrentHashMap](http://java.sun.com/javase/6/docs/api/java/util/concurrent/ConcurrentHashMap.html) to provide eviction ordering.
   * Avoids lock contention by amortizing the penalty under lock.
 
-See the [design document](Design.md) and the StrangeLoop conference [slides](http://concurrentlinkedhashmap.googlecode.com/files/ConcurrentCachingAtGoogle.pdf) ([Concurrent Caching at Google](https://thestrangeloop.com/sessions/concurrent-caching-with-mapmaker)).
+See the [design document](../Design) and the StrangeLoop conference [slides](http://concurrentlinkedhashmap.googlecode.com/files/ConcurrentCachingAtGoogle.pdf) ([Concurrent Caching at Google](https://thestrangeloop.com/sessions/concurrent-caching-with-mapmaker)).
 
 # Features #
   * LRU page replacement policy (currently being upgraded to LIRS).
@@ -12,13 +12,13 @@ See the [design document](Design.md) and the StrangeLoop conference [slides](htt
   * Can bound by the size of the values (e.g. Multimap cache).
   * Can notify a listener when an entry is evicted.
 
-See the [tutorial](ExampleUsage.md) for examples of using this library.
+See the [tutorial](../ExampleUsage) for examples of using this library.
 
 # Status #
   * **Released v1.4.2** with _Least-Recently-Used_ page replacement policy.
   * Integrated into [Google Guava](http://code.google.com/p/guava-libraries/) ([MapMaker](http://guava-libraries.googlecode.com/svn/trunk/javadoc/com/google/common/collect/MapMaker.html), [CacheBuilder](http://guava-libraries.googlecode.com/svn/trunk/javadoc/com/google/common/cache/CacheBuilder.html))
 
-See the [Changelog](Changelog.md) for version history.
+See the [Changelog](../Changelog) for version history.
 
 ## Future ##
 
@@ -26,7 +26,7 @@ See the [Changelog](Changelog.md) for version history.
 
   * [Caffeine](https://github.com/ben-manes/caffeine): A Java 8 rewrite of Guava Cache is the current focus for further development.
 
-See the [Changelog](Changelog.md) for more details and current progress.
+See the [Changelog](../Changelog) for more details and current progress.
 
 ## Maven ##
 Maven users should choose one of the dependencies based on their JDK version.
