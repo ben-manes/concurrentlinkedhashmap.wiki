@@ -21,7 +21,7 @@ A single buffer provides FIFO semantics so that a drain applies each operation i
 
 The usage of multiple buffers improves concurrency at the cost of no longer maintaining order. This can be resolved by tagging each operation with an id and sorting the operations prior to applying them. To avoid the counter from causing contention, it can be racy to allow duplicate ids. The combination of counting sort and closed addressing reduces the runtime cost to an O(n) sort.
 
-![draining](https://github.com/ben-manes/concurrentlinkedhashmap/tree/wiki/images/design/amortized/draining.png)
+![draining](https://raw.githubusercontent.com/ben-manes/concurrentlinkedhashmap/wiki/images/design/amortized/draining.png)
 
 ## Out-of-Order Processing ##
 
