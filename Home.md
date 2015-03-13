@@ -4,7 +4,7 @@ A high performance version of [java.util.LinkedHashMap](http://java.sun.com/java
   * A linked list runs through a [ConcurrentHashMap](http://java.sun.com/javase/6/docs/api/java/util/concurrent/ConcurrentHashMap.html) to provide eviction ordering.
   * Avoids lock contention by amortizing the penalty under lock.
 
-See the [design document](../Design) and the StrangeLoop conference [slides](http://concurrentlinkedhashmap.googlecode.com/files/ConcurrentCachingAtGoogle.pdf) ([Concurrent Caching at Google](https://thestrangeloop.com/sessions/concurrent-caching-with-mapmaker)).
+See the [design document](Design) and the StrangeLoop conference [slides](http://concurrentlinkedhashmap.googlecode.com/files/ConcurrentCachingAtGoogle.pdf) ([Concurrent Caching at Google](https://thestrangeloop.com/sessions/concurrent-caching-with-mapmaker)).
 
 # Features #
   * LRU page replacement policy (currently being upgraded to LIRS).
