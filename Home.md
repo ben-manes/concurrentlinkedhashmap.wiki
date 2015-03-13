@@ -50,6 +50,6 @@ Maven users should choose one of the dependencies based on their JDK version.
 # Performance #
 In this benchmark an unbounded [ConcurrentHashMap](http://java.sun.com/javase/6/docs/api/java/util/concurrent/ConcurrentHashMap.html) is compared to a [ConcurrentLinkedHashMap](http://concurrentlinkedhashmap.googlecode.com/svn/wiki/release-1.3.1-LRU/com/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap.html) v1.0 with a maximum size of 5,000 entries under an artificially high load (250 threads, 4-cores).
 
-![http://concurrentlinkedhashmap.googlecode.com/svn/wiki/images/performance/get.png](http://concurrentlinkedhashmap.googlecode.com/svn/wiki/images/performance/get.png)
+![get](https://raw.githubusercontent.com/ben-manes/concurrentlinkedhashmap/wiki/images/performance/get.png)
 
-![http://concurrentlinkedhashmap.googlecode.com/svn/wiki/images/performance/put.png](http://concurrentlinkedhashmap.googlecode.com/svn/wiki/images/performance/put.png)
+![put](https://raw.githubusercontent.com/ben-manes/concurrentlinkedhashmap/wiki/images/performance/put.png)
