@@ -13,7 +13,7 @@ An alternative approach is to realize that the data structure can be split into 
 
 This observation allows the operations on the list to be applied lazily by buffering them. This allows threads to avoid needing to acquire the lock and the buffer can be drained in a non-blocking fashion. Instead of incurring lock contention, the penalty of draining the buffer is amortized across threads. This drain must be performed when either the buffer exceeds a threshold size or a write is performed.
 
-![amortization](https://github.com/ben-manes/concurrentlinkedhashmap/tree/wiki/images/design/amortized/amortization.png)
+![amortization](https://raw.githubusercontent.com/ben-manes/concurrentlinkedhashmap/wiki/images/design/amortized/amortization.png)
 
 ## Scalable Buffers ##
 
